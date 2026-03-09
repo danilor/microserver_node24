@@ -1,9 +1,8 @@
 const getSecurityToken = ()=>{
-    const dated = new Date();
-    const isoFormat = dated.toISOString();
-    return btoa(isoFormat);
+   return 'ABC';
 }
 
 export {
     getSecurityToken
+
 };
