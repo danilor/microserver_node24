@@ -6,7 +6,7 @@ const OnlineUsersEndpoint = async (req: any, res: any) => {
 
     const securityToken = getSecurityToken();
 
-    const url = 'https://creativestudioservices.cisco.com/api/auth/online/' + securityToken;
+    const url = 'https://example.server.com/api/auth/online/' + securityToken;
     try {
         const { data } = await axios.get(url);
         return respondSuccess(res, {
@@ -18,5 +18,6 @@ const OnlineUsersEndpoint = async (req: any, res: any) => {
 
 
 }
+
 
 export default OnlineUsersEndpoint;
